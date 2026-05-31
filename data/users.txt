@@ -1,0 +1,2 @@
+1|2026-05-08T12:37:49.441121|2026-05-08T12:37:49.442259100|System Admin|admin@example.com|071000000|Main Office|admin|admin123|ADMIN|true
+2|2026-05-08T12:36:01.747942800|2026-05-08T12:36:01.747942800|Stock Staff|staff@example.com|0711111111|Store Room|staff|staff123|STAFF|true

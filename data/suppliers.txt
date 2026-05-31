@@ -1,0 +1,2 @@
+1|2026-05-08T12:36:01.657254800|2026-05-08T12:36:01.657254800|Nimal Perera|ABC Suppliers|abc@example.com|0711234567|Colombo|true
+2|2026-05-08T12:36:01.671837400|2026-05-08T12:36:01.671837400|Kamal Silva|Global Traders|global@example.com|0777654321|Negombo|true
